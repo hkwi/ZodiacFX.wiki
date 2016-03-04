@@ -1,3 +1,4 @@
+* fail secure, fail standalone
 * ff group
 * queue
 * meter
