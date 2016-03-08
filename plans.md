@@ -1,6 +1,5 @@
 * try lwip master for both IPv4 & ipv6
 * ptcp openflow connection support: `ovs-ofctl -O OpenFlow13 tcp:10.0.1.99:6633`
-* fail secure, fail standalone
 * ff group
 * queue
 * meter
