@@ -7,3 +7,4 @@
 * telnet interface
 * vxlan logical port support
 * SPI stacking
+* openflow 1.0
