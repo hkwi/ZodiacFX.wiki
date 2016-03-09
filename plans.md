@@ -8,3 +8,4 @@
 * vxlan logical port support
 * SPI stacking
 * openflow 1.0
+* better memory management : fear for OOM
