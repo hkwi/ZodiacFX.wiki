@@ -9,3 +9,6 @@
 * SPI stacking
 * openflow 1.0
 * better memory management : fear for OOM
+* reassemble
+* configurable OFPC_FRAG_
+* configurable features
